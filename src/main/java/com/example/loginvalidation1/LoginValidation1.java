@@ -2,7 +2,7 @@ package com.example.loginvalidation1;
 
 import java.util.Scanner;
 
-public class LoginValidation1 {
+public class LoginValidation {
 
     // Email validation
     public static boolean validEmail(String email) {
